@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pakistan's Leading Electric Bus Public Transport System">
+    <title>EcoBus - Electric Buses Pakistan</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- HEADER WITH RESPONSIVE NAVIGATION -->
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <h1>⚡ EcoBus</h1>
+                <p class="header__tagline">Green Transit for Pakistan</p>
+            </div>
+            
+            <!-- Hamburger Menu Button -->
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+
+            <!-- Navigation Menu -->
+            <nav class="nav" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="#routes" class="nav__link">Routes</a></li>
+                    <li><a href="#schedule" class="nav__link">Schedule</a></li>
+                    <li><a href="#buses" class="nav__link">Bus Info</a></li>
+                    <li><a href="#fares" class="nav__link">Fares</a></li>
+                    <li><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero__content">
+            <h2 class="hero__title">Sustainable Urban Mobility</h2>
+            <p class="hero__subtitle">Experience Pakistan's first large-scale electric bus network</p>
+            <button class="btn btn--primary">Book Your Ride</button>
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT GRID -->
+    <main class="container">
+        
+        <!-- ROUTES SECTION -->
+        <section id="routes" class="section section--routes">
+            <h2 class="section__title">Our Routes</h2>
+            <div class="routes-grid">
+                <article class="route-card">
+                    <div class="route-card__header">
+                        <span class="route-card__number">Route 1</span>
+                        <span class="route-card__distance">12.5 km</span>
+                    </div>
+                    <h3 class="route-card__title">Downtown Express</h3>
+                    <p class="route-card__description">Main City Center to Airport Road</p>
+                    <div class="route-card__meta">
+                        <span>🕐 25 mins</span>
+                        <span>🚌 Every 15 min</span>
+                    </div>
+                </article>
+
+                <article class="route-card">
+                    <div class="route-card__header">
+                        <span class="route-card__number">Route 2</span>
+                        <span class="route-card__distance">18.3 km</span>
+                    </div>
+                    <h3 class="route-card__title">Suburban Link</h3>
+                    <p class="route-card__description">Central Bus Station to University Campus</p>
+                    <div class="route-card__meta">
+                        <span>🕐 35 mins</span>
+                        <span>🚌 Every 20 min</span>
+                    </div>
+                </article>
+
+                <article class="route-card">
+                    <div class="route-card__header">
+                        <span class="route-card__number">Route 3</span>
+                        <span class="route-card__distance">9.8 km</span>
+                    </div>
+                    <h3 class="route-card__title">Market Avenue</h3>
+                    <p class="route-card__description">Shopping District Loop</p>
+                    <div class="route-card__meta">
+                        <span>🕐 18 mins</span>
+                        <span>🚌 Every 10 min</span>
+                    </div>
+                </article>
+
+                <article class="route-card">
+                    <div class="route-card__header">
+                        <span class="route-card__number">Route 4</span>
+                        <span class="route-card__distance">15.2 km</span>
+                    </div>
+                    <h3 class="route-card__title">Business District</h3>
+                    <p class="route-card__description">Corporate Zone to Residential Area</p>
+                    <div class="route-card__meta">
+                        <span>🕐 28 mins</span>
+                        <span>🚌 Every 12 min</span>
+                    </div>
+                </article>
+
+                <article class="route-card">
+                    <div class="route-card__header">
+                        <span class="route-card__number">Route 5</span>
+                        <span class="route-card__distance">14.6 km</span>
+                    </div>
+                    <h3 class="route-card__title">Harbor Route</h3>
+                    <p class="route-card__description">Port Area to Industrial Zone</p>
+                    <div class="route-card__meta">
+                        <span>🕐 32 mins</span>
+                        <span>🚌 Every 18 min</span>
+                    </div>
+                </article>
+
+                <article class="route-card">
+                    <div class="route-card__header">
+                        <span class="route-card__number">Route 6</span>
+                        <span class="route-card__distance">11.4 km</span>
+                    </div>
+                    <h3 class="route-card__title">Night Line</h3>
+                    <p class="route-card__description">24/7 Evening & Night Service</p>
+                    <div class="route-card__meta">
+                        <span>🕐 22 mins</span>
+                        <span>🚌 Every 25 min</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SCHEDULE SECTION -->
+        <section id="schedule" class="section section--schedule">
+            <h2 class="section__title">Operating Schedule</h2>
+            <div class="schedule-wrapper">
+                <div class="schedule-card">
+                    <h3 class="schedule-card__title">Morning Peak</h3>
+                    <p class="schedule-card__time">6:00 AM - 9:00 AM</p>
+                    <p class="schedule-card__detail">Every 8-10 minutes</p>
+                </div>
+                <div class="schedule-card">
+                    <h3 class="schedule-card__title">Mid Day</h3>
+                    <p class="schedule-card__time">9:00 AM - 4:00 PM</p>
+                    <p class="schedule-card__detail">Every 12-15 minutes</p>
+                </div>
+                <div class="schedule-card">
+                    <h3 class="schedule-card__title">Evening Peak</h3>
+                    <p class="schedule-card__time">4:00 PM - 8:00 PM</p>
+                    <p class="schedule-card__detail">Every 8-10 minutes</p>
+                </div>
+                <div class="schedule-card">
+                    <h3 class="schedule-card__title">Night Service</h3>
+                    <p class="schedule-card__time">8:00 PM - 12:00 AM</p>
+                    <p class="schedule-card__detail">Every 20-25 minutes</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BUS INFORMATION SECTION -->
+        <section id="buses" class="section section--buses">
+            <h2 class="section__title">Our Fleet</h2>
+            <div class="fleet-grid">
+                <div class="bus-card">
+                    <div class="bus-card__icon">🚌</div>
+                    <h3>EcoBus 40</h3>
+                    <ul class="bus-features">
+                        <li>Capacity: 40 passengers</li>
+                        <li>Range: 300 km</li>
+                        <li>Charging: 4 hours</li>
+                        <li>Zero Emissions</li>
+                    </ul>
+                </div>
+                <div class="bus-card">
+                    <div class="bus-card__icon">🚎</div>
+                    <h3>EcoBus 60</h3>
+                    <ul class="bus-features">
+                        <li>Capacity: 60 passengers</li>
+                        <li>Range: 350 km</li>
+                        <li>Charging: 5 hours</li>
+                        <li>Wheelchair Accessible</li>
+                    </ul>
+                </div>
+                <div class="bus-card">
+                    <div class="bus-card__icon">🚐</div>
+                    <h3>EcoBus Express</h3>
+                    <ul class="bus-features">
+                        <li>Capacity: 30 passengers</li>
+                        <li>Range: 250 km</li>
+                        <li>Charging: 3 hours</li>
+                        <li>Premium Comfort</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FARES SECTION -->
+        <section id="fares" class="section section--fares">
+            <h2 class="section__title">Ticket Pricing</h2>
+            <div class="fares-grid">
+                <div class="fare-card">
+                    <h3>Single Journey</h3>
+                    <p class="fare-price">Rs. 50-100</p>
+                    <p class="fare-desc">One trip anywhere on network</p>
+                </div>
+                <div class="fare-card">
+                    <h3>Day Pass</h3>
+                    <p class="fare-price">Rs. 300</p>
+                    <p class="fare-desc">Unlimited rides for 24 hours</p>
+                </div>
+                <div class="fare-card">
+                    <h3>Weekly Card</h3>
+                    <p class="fare-price">Rs. 1,500</p>
+                    <p class="fare-desc">Unlimited rides for 7 days</p>
+                </div>
+                <div class="fare-card">
+                    <h3>Monthly Pass</h3>
+                    <p class="fare-price">Rs. 4,500</p>
+                    <p class="fare-desc">Unlimited rides entire month</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- CONTACT/FOOTER SECTION -->
+    <footer id="contact" class="footer">
+        <div class="footer__container">
+            <div class="footer__section">
+                <h3>EcoBus Pakistan</h3>
+                <p>Sustainable public transport for a cleaner future</p>
+            </div>
+            <div class="footer__section">
+                <h4>Contact</h4>
+                <p>📞 1800-ECOBUS (32628)</p>
+                <p>📧 info@ecobus.pk</p>
+            </div>
+            <div class="footer__section">
+                <h4>Hours</h4>
+                <p>🕐 6:00 AM - 12:00 AM Daily</p>
+                <p>🌍 All Major Cities</p>
+            </div>
+            <div class="footer__section">
+                <h4>Follow Us</h4>
+                <p>Facebook | Instagram | Twitter</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2024 EcoBus Pakistan. Leading the Electric Revolution.</p>
+        </div>
+    </footer>
+
+    <!-- Minimal JS for hamburger menu (CSS-first, but this ensures functionality) -->
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        navToggle.addEventListener('click', () => {
+            const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+            navToggle.setAttribute('aria-expanded', !isOpen);
+            navMenu.classList.toggle('nav--open');
+        });
+
+        // Close menu when link clicked
+        document.querySelectorAll('.nav__link').forEach(link => {
+            link.addEventListener('click', () => {
+                navToggle.setAttribute('aria-expanded', 'false');
+                navMenu.classList.remove('nav--open');
+            });
+        });
+    </script>
+</body>
+</html>
